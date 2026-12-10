@@ -7,6 +7,7 @@
 </a>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2ea44f?style=flat-square" alt="Open to Opportunities" />
   <a href="https://github.com/feixiao?tab=followers"><img src="https://img.shields.io/github/followers/feixiao?style=flat-square&logo=github&label=Followers&color=fe428e" alt="Followers" /></a>
   <a href="https://github.com/feixiao?tab=repositories"><img src="https://img.shields.io/github/stars/feixiao?style=flat-square&logo=github&label=Stars&color=fe428e" alt="Stars" /></a>
   <a href="https://github.com/feixiao?tab=repositories"><img src="https://img.shields.io/badge/Repos-230+-fe428e?style=flat-square&logo=github" alt="Repositories" /></a>
@@ -21,6 +22,7 @@
 - 🎥 **Multimedia & RTC**：构建 FFmpeg 编解码知识体系，沉淀 WebRTC 传输协议、SFU 服务端与 Android Native 音视频实践
 - ⚡ **Systems & Backend**：深耕 Golang 与 Modern C++ 系统编程，深究高并发模型、异步 I/O 与分布式消息中间件底层原理
 - 🧩 **Architecture & Craft**：追求整洁代码（Clean Code）与优雅设计，主笔 23 种设计模式多语言实战，兼顾稳健架构与工程素养
+- 💼 **Open to Opportunities**：正在看新机会（AI Agent / 语音多模态 / 音视频 RTC / 系统架构方向），欢迎交流合作，随时来撩 👋
 
 ## 📌 Featured Projects
 

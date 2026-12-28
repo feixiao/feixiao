@@ -3,7 +3,7 @@
 # 👨‍💻 Hi, I'm Frank
 
 <a href="https://github.com/feixiao">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FE428E&center=true&vCenter=true&width=560&lines=AI+Agent+Engineering+%26+Voice+AI;Golang+%26+C%2FC%2B%2B+Systems+Programming;Audio%2FVideo+Streaming+(FFmpeg+%2B+WebRTC);Distributed+Systems+%26+Middleware;Building+Practical+%26+Robust+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FE428E&center=true&vCenter=true&width=560&lines=Audio%2FVideo+%26+RTC+(FFmpeg+%2B+WebRTC);Linux+C%2FC%2B%2B+Network+Programming;Golang+%26+Distributed+Middleware;AI+Agent+Engineering+%26+Voice+AI;Building+Practical+%26+Robust+Software" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -18,11 +18,11 @@
 
 ## 🚀 About Me
 
-- 🤖 **AI & Agent**：深耕 AI Agent 全栈工程（确定性 Harness 内核、端云推理优化与评测体系），结合音视频实践打造端云协同智能语音 Agent
-- 🎥 **Multimedia & RTC**：构建 FFmpeg 编解码知识体系，沉淀 WebRTC 传输协议、SFU 服务端与 Android Native 音视频实践
-- ⚡ **Systems & Backend**：深耕 Golang 与 Modern C++ 系统编程，深究高并发模型、异步 I/O 与分布式消息中间件底层原理
+- 🎥 **Audio/Video & RTC**：深耕音视频多媒体与实时通信，涵盖 FFmpeg 编解码、GStreamer 流媒体管道、WebRTC 传输协议、SFU 服务端及 Android Native 音视频工程实践
+- ⚡ **Linux Network Programming**：深耕 Linux 平台 C/C++ 网络编程与服务端研发，专注高性能网络通信、高并发模型与异步 I/O，兼顾 Golang 及分布式中间件底层原理
+- 🤖 **AI & Agent**：探索 AI Agent 全栈工程（确定性 Harness 内核、端云推理优化与评测体系），结合音视频实践构建端云协同智能语音 Agent
 - 🧩 **Architecture & Craft**：追求整洁代码（Clean Code）与优雅设计，主笔 23 种设计模式多语言实战，兼顾稳健架构与工程素养
-- 💼 **Open to Opportunities**：正在看新机会（AI Agent / 语音多模态 / 音视频 RTC / 系统架构方向），欢迎交流合作，随时来撩 👋
+- 💼 **Open to Opportunities**：正在看新机会，欢迎交流合作，随时来撩 👋
 
 ## 📌 Featured Projects
 
